@@ -3,6 +3,7 @@
 // 
 
 header.masthead {
+<<<<<<< Updated upstream
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -12,6 +13,11 @@ header.masthead {
     // The same inset at the bottom keeps the buttons off the next section.
     padding-top: var(--gz-masthead-offset, #{$navbar-height});
     padding-bottom: calc(var(--gz-masthead-offset, #{$navbar-height}) / 2);
+=======
+    padding-top: 10rem;
+    padding-bottom: calc(10rem - #{$navbar-height});
+    border-bottom: 3px solid $gz-red;
+>>>>>>> Stashed changes
 
     background: linear-gradient(
             to bottom,
@@ -60,9 +66,18 @@ header.masthead {
     .gz-masthead-wordmark {
         display: block;
         width: 100%;
+<<<<<<< Updated upstream
         height: 100%;
         object-fit: contain;
         object-position: center;
+=======
+        height: auto;
+        max-width: 42rem;
+        object-fit: contain;
+        object-position: center;
+        margin-left: auto;
+        margin-right: auto;
+>>>>>>> Stashed changes
     }
 
     h1 {
@@ -70,6 +85,18 @@ header.masthead {
     }
 
     @include media-breakpoint-up(lg) {
+<<<<<<< Updated upstream
+=======
+        height: 100vh;
+        min-height: 40rem;
+        padding-top: $navbar-height;
+        padding-bottom: 0;
+
+        .gz-masthead-wordmark {
+            max-height: clamp(12rem, 44vh, 34rem);
+        }
+
+>>>>>>> Stashed changes
         p {
             font-size: 1.15rem;
         }
