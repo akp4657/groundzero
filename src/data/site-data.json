@@ -1,13 +1,12 @@
 {
   "upcomingEvents": [
     {
-      "title": "Upstate Uproar Gaming Festival 2026",
-      "date": "November 7–8, 2026",
-      "venue": "Rochester, NY",
-      "ticketUrl": "https://www.start.gg/tournament/upstate-uproar-gaming-festival-2026/details",
-      "poster": "assets/img/events/uugf.jfif",
-      "ticketNote": "A festival pass is required for entry.",
-      "ticketLabel": "Buy Festival Pass"
+      "title": "Ground Zero - Chapter 12",
+      "date": "January 24, 2027",
+      "venue": "Aerial Arts of Rochester",
+      "ticketUrl": "https://groundzeroshop.bigcartel.com/category/tickets",
+      "poster": "assets/img/events/chapter12home.jfif",
+      "eventsPoster": "assets/img/events/chapter12.jfif"
     }
   ],
   "seminarGuests": [
@@ -48,6 +47,98 @@
     }
   ],
   "results": [
+    {
+      "date": "November 8, 2026",
+      "event": "Upstate Uproar Gaming Festival 2026 — Day 2",
+      "matches": [
+        {
+          "match": "Tag Team Match",
+          "result": "Primetime defeat Wrong Turn",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "Nick Ando defeats Thomas Foolery",
+          "notes": ""
+        },
+        {
+          "match": "Scramble Match",
+          "result": "Cheech defeats Danny Ransom, Charlie Locke, Drew Hawkins, Tyler Echo, and Billy Rivers",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "Trixzy defeats Cloudy",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "Kenny St★r defeats Josh",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "CJ Settles defeats Mattick",
+          "notes": ""
+        },
+        {
+          "match": "Upstate Uproar Battle Royal",
+          "result": "Kenny St★r wins the Upstate Uproar Battle Royal",
+          "notes": ""
+        },
+        {
+          "match": "Tag Team Match",
+          "result": "Price Purgold & Chael Connors defeat Tyler James Epixx & Julio Diamanté",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "date": "November 7, 2026",
+      "event": "Upstate Uproar Gaming Festival 2026 — Day 1",
+      "matches": [
+        {
+          "match": "Singles Match",
+          "result": "Price Purgold defeats Darren Crowe",
+          "notes": ""
+        },
+        {
+          "match": "Scramble Match",
+          "result": "CJ Settles defeats Scott Richards, Hellbrid, Colt Allen, Drew Hawkins, and Charlie Locke",
+          "notes": ""
+        },
+        {
+          "match": "Tag Team Match",
+          "result": "Wrong Turn defeat Yung Boiz",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "Cheech defeats Jeremiah Richter",
+          "notes": ""
+        },
+        {
+          "match": "Ground Zero Tag Team Title Match",
+          "result": "High Seas (c) defeat Trixzy Foolery",
+          "notes": "High Seas retain"
+        },
+        {
+          "match": "Singles Match",
+          "result": "Julio Diamanté defeats Cerin Rahne",
+          "notes": ""
+        },
+        {
+          "match": "Singles Match",
+          "result": "Mattick defeats Tyler Echo",
+          "notes": ""
+        },
+        {
+          "match": "Tag Team Match",
+          "result": "Primetime defeat St★rburst",
+          "notes": ""
+        }
+      ]
+    },
     {
       "date": "September 20, 2026",
       "event": "Ground Zero - Chapter 11",
